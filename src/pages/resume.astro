@@ -1,16 +1,22 @@
 ---
-// src/pages/contact.astro
+// src/pages/resume.astro
 import MainLayout from "../layouts/MainLayout.astro";
 ---
 
 <MainLayout title="Resume - Atiquzzaman Soikat">
   <section class="container mx-auto px-4 py-10">
     <h1 class="text-4xl font-bold">Md Atiquzzaman Soikat</h1>
-    <h2 class="text-2xl text-gray-600">Senior Frontend Engineer</h2>
+    <h2 class="text-2xl text-gray-600">Senior Full-Stack Engineer</h2>
     <p class="mt-2 text-lg">
-      atik.aiub@gmail.com | <a
+      Dhaka, Bangladesh (UTC+6) | atik.aiub@gmail.com | <a
         href="https://www.linkedin.com/in/atiquzzaman-soikat/">LinkedIn</a
-      > | <a href="http://github.com/azs06/">GitHub</a>
+      > | <a href="https://github.com/azs06/">GitHub</a>
+    </p>
+    <p class="mt-4">
+      Hands-on engineering lead with 12+ years of experience, including 9+ on
+      remote teams. Builds and leads TypeScript products, Node.js services and
+      integrations across e-commerce and hospitality, with a focus on reliable
+      workflows, automated testing and code review.
     </p>
 
     <hr class="my-6 border-gray-300" />
@@ -18,21 +24,64 @@ import MainLayout from "../layouts/MainLayout.astro";
     <h3 class="text-3xl font-semibold">Professional Experience</h3>
 
     <section class="mt-6">
+      <h4 class="text-2xl font-semibold">ReformedTech</h4>
+      <p class="text-gray-600">CTO, Hands-on Engineering | 2025 - Present</p>
+      <ul class="pl-6 mt-2 list-none">
+        <li>
+          Lead a three-person team building <a
+            href="https://dokanepos.com"
+            class="text-blue-600">DokanePOS</a
+          >, an AI-based POS and sales ERP used by 100+ businesses, with a
+          Next.js frontend and Laravel API.
+        </li>
+        <li>
+          Built AI tool calling for DokanePOS sales and inventory reports, and
+          kept scheduled loss and mismatch alerts rule-based.
+        </li>
+        <li>
+          Shipped the DokanePOS Shopify integration in two weeks. Kept inventory
+          and accounting in the POS and sent Shopify fulfillment updates only
+          after staff confirmed courier handoff.
+        </li>
+        <li>Introduced Raspberry Pi services for offline POS operations.</li>
+        <li>
+          Designed the architecture and deployment pipeline for Ekhanei, an
+          online marketplace, and built roughly 80% of its React, Next.js and
+          TypeScript frontend.
+        </li>
+        <li>
+          Built a Node.js/Express service that maps attendance-device events to
+          clock-in, break and overtime records for a Laravel HR platform.
+        </li>
+        <li>
+          Migrated infrastructure from AWS at about USD 250 per month to three
+          Hetzner servers at €70 per month.
+        </li>
+      </ul>
+    </section>
+
+    <section class="mt-6">
       <h4 class="text-2xl font-semibold">Skipper Hospitality</h4>
       <p class="text-gray-600">
         Senior Software Engineer / Team Lead | 2021 - 2024
       </p>
       <ul class="pl-6 mt-2 list-none">
+        <li>
+          Built an embeddable booking engine in Svelte, TypeScript and XState.
+          Integrated hotel CRS/PMS APIs and modeled booking flows around
+          asynchronous rates and availability.
+        </li>
+        <li>
+          Led a major XState upgrade across booking flows and mentored engineers
+          through implementation and code review.
+        </li>
+        <li>Introduced unit and end-to-end tests.</li>
         <li>Led development of a custom 11ty framework for client websites.</li>
         <li>Implemented an SEO audit tool for pre-deployment testing.</li>
         <li>
           Developed a CLI application for streamlined website development.
         </li>
         <li>Contributed to an open-source web components library.</li>
-        <li>
-          Bootstrapped and architected the Cash Widget application (Svelte,
-          TypeScript, XState).
-        </li>
       </ul>
     </section>
 
@@ -42,8 +91,11 @@ import MainLayout from "../layouts/MainLayout.astro";
       <ul class="list-none pl-6 mt-2">
         <li>Developed the initial version of ButlerMenu.com.</li>
         <li>
-          Built the first version of Butler Mobile App using React Native.
+          Built the first version of the Butler mobile app in React Native, an
+          Android app for kitchen order operations with drag-and-drop for
+          upcoming orders.
         </li>
+        <li>Built TypeScript/Node.js services for data synchronization.</li>
         <li>Maintained and enhanced Order Management System (OMS).</li>
       </ul>
     </section>
@@ -53,8 +105,69 @@ import MainLayout from "../layouts/MainLayout.astro";
       <p class="text-gray-600">Frontend Developer | 2015 - 2017</p>
       <ul class="list-none pl-6 mt-2">
         <li>Developed key features and optimized layouts with Flexbox.</li>
+        <li>Built real-time customer chat.</li>
         <li>Led major design refresh efforts.</li>
         <li>Upgraded Ember.js from v1.10 to v1.13.</li>
+      </ul>
+    </section>
+
+    <hr class="my-6 border-gray-300" />
+
+    <h3 class="text-3xl font-semibold">Selected Projects and Open Source</h3>
+
+    <section class="mt-6">
+      <h4 class="text-2xl font-semibold">
+        <a href="https://github.com/azs06/pi-term" class="text-blue-600"
+          >PiTerm</a
+        >
+      </h4>
+      <p class="text-gray-600">Open-source TypeScript AI assistant</p>
+      <ul class="list-none pl-6 mt-2">
+        <li>
+          Self-hosted AI coding assistant on Cloudflare Workers and Durable
+          Objects that runs for about $5 a month.
+        </li>
+        <li>
+          Always-on agent with SQLite-backed sessions and alarms that resume
+          work after runtime eviction. Keeps tool execution on a local runner,
+          with cloud-model fallback when the runner is offline.
+        </li>
+        <li>
+          Built an MCP client with per-tool approvals, with regression tests for
+          reconnects and pagination.
+        </li>
+      </ul>
+    </section>
+
+    <section class="mt-6">
+      <h4 class="text-2xl font-semibold">
+        <a href="https://staticly.online" class="text-blue-600">Staticly</a>
+      </h4>
+      <p class="text-gray-600">AI website generator</p>
+      <ul class="list-none pl-6 mt-2">
+        <li>
+          Integrated OpenAI and Gemini with the Vercel AI SDK. Used Cloudflare
+          Workers, Queues, KV and Durable Objects for background site generation
+          and workflow state.
+        </li>
+      </ul>
+    </section>
+
+    <section class="mt-6">
+      <h4 class="text-2xl font-semibold">
+        <a
+          href="https://github.com/dreamshiftdev/dreamshift"
+          class="text-blue-600">Dreamshift</a
+        >
+      </h4>
+      <p class="text-gray-600">Contributor</p>
+      <ul class="list-none pl-6 mt-2">
+        <li>
+          Merged 8 PRs, mostly hardening the Chrome extension: fixed
+          attach/detach and socket race conditions, stopped retries on replaced
+          or unauthorized sessions, and cleaned up on disconnect.
+        </li>
+        <li>Added linux-arm64 support to the CLI installer, with tests.</li>
       </ul>
     </section>
 
@@ -82,11 +195,16 @@ import MainLayout from "../layouts/MainLayout.astro";
 
     <h3 class="text-3xl font-semibold">Technical Skills</h3>
     <ul class="list-none pl-6 mt-2">
-      <li>JavaScript (Expert), TypeScript (Expert), HTML5, CSS3</li>
-      <li>React, Svelte, Vue.js, Angular, Ember.js</li>
-      <li>Node.js, Python, PHP</li>
-      <li>PostgreSQL, MongoDB, MySQL</li>
-      <li>AWS, GCP, Docker</li>
+      <li>TypeScript (Expert), JavaScript (Expert), HTML5, CSS3</li>
+      <li>
+        React, Next.js, Svelte, XState, React Native, Vue.js, Angular, Ember.js
+      </li>
+      <li>Node.js, Express, Laravel, PHP, Python, REST APIs, MCP</li>
+      <li>PostgreSQL, MySQL, SQLite, MongoDB</li>
+      <li>
+        Cloudflare Workers and Durable Objects, AWS, GCP, Docker, GitHub Actions
+      </li>
+      <li>Vitest, Playwright, Jest</li>
     </ul>
   </section>
 </MainLayout>
